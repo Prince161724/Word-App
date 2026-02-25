@@ -13,5 +13,6 @@ function Alert(props) {
         </>
     );
 }
+//Here is the second alert js that is best
 
 export default Alert;
